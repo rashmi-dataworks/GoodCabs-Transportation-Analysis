@@ -93,43 +93,6 @@ The project dataset covers **10 cities over six months (January to June 2024)**.
 - Percentage calculations and `NULLIF()` for safe division
 - Date functions for monthly analysis
 
-## Repository Structure
-
-```text
-GoodCabs-Transportation-Analysis/
-│
-├── README.md
-├── .gitignore
-│
-├── source/
-│   ├── problem_statement.pdf
-│   ├── ad-hoc-requests.pdf
-│   ├── Key_Metrics_For_Dashboard.pdf
-│   └── primary_and_secondary_questions.pdf
-│
-├── sql/
-│   └── ad-hoc-analysis/
-│       ├── 01_city_fare_trip_summary.sql
-│       ├── 02_monthly_trip_target_performance.sql
-│       ├── 03_repeat_passenger_trip_frequency.sql
-│       ├── 04_new_passenger_city_ranking.sql
-│       ├── 05_highest_revenue_month_by_city.sql
-│       └── 06_repeat_passenger_rate_analysis.sql
-│
-├── outputs/
-│   └── ad-hoc-analysis/
-│       ├── 01_city_fare_trip_summary.csv
-│       ├── 02_monthly_trip_target_performance.csv
-│       ├── 03_repeat_passenger_trip_frequency.csv
-│       ├── 04_new_passenger_city_ranking.csv
-│       ├── 05_highest_revenue_month_by_city.csv
-│       └── 06_repeat_passenger_rate_analysis.csv
-│
-└── power-bi/
-    └── dashboard/
-        └── README.md
-```
-
 ## SQL Ad-hoc Analysis
 
 Six business requests are answered using SQL. Each query is stored separately, and its corresponding result is available as a CSV file in `outputs/ad-hoc-analysis/`.
@@ -145,12 +108,12 @@ Six business requests are answered using SQL. Each query is stored separately, a
 
 ### Query files
 
-- [`01_city_fare_trip_summary.sql`](sql/ad-hoc-analysis/01_city_fare_trip_summary.sql)
-- [`02_monthly_trip_target_performance.sql`](sql/ad-hoc-analysis/02_monthly_trip_target_performance.sql)
-- [`03_repeat_passenger_trip_frequency.sql`](sql/ad-hoc-analysis/03_repeat_passenger_trip_frequency.sql)
-- [`04_new_passenger_city_ranking.sql`](sql/ad-hoc-analysis/04_new_passenger_city_ranking.sql)
-- [`05_highest_revenue_month_by_city.sql`](sql/ad-hoc-analysis/05_highest_revenue_month_by_city.sql)
-- [`06_repeat_passenger_rate_analysis.sql`](sql/ad-hoc-analysis/06_repeat_passenger_rate_analysis.sql)
+- [`01_city_fare_trip_summary.sql`](SQL/ad-hoc-analysis/01_city_fare_trip_summary.sql)
+- [`02_monthly_trip_target_performance.sql`](SQL/ad-hoc-analysis/02_monthly_trip_target_performance.sql)
+- [`03_repeat_passenger_trip_frequency.sql`](SQL/ad-hoc-analysis/03_repeat_passenger_trip_frequency.sql)
+- [`04_new_passenger_city_ranking.sql`](SQL/ad-hoc-analysis/04_new_passenger_city_ranking.sql)
+- [`05_highest_revenue_month_by_city.sql`](SQL/ad-hoc-analysis/05_highest_revenue_month_by_city.sql)
+- [`06_repeat_passenger_rate_analysis.sql`](SQL/ad-hoc-analysis/06_repeat_passenger_rate_analysis.sql)
 
 ## How to Explore the Project
 
