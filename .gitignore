@@ -1,0 +1,9 @@
+# Power BI temporary and backup files
+*.tmp
+*.bak
+~$*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
