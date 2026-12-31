@@ -95,7 +95,7 @@ The project dataset covers **10 cities over six months (January to June 2024)**.
 
 ## SQL Ad-hoc Analysis
 
-Six business requests are answered using SQL. Each query is stored separately, and its corresponding result is available as a CSV file in `outputs/ad-hoc-analysis/`.
+Six business requests are answered using SQL. Each query is stored separately, and its corresponding result is available as a CSV file in `outputs/`.
 
 | # | Business request | Key SQL techniques |
 |---:|---|---|
@@ -114,31 +114,6 @@ Six business requests are answered using SQL. Each query is stored separately, a
 - [`04_new_passenger_city_ranking.sql`](SQL/ad-hoc-analysis/04_new_passenger_city_ranking.sql)
 - [`05_highest_revenue_month_by_city.sql`](SQL/ad-hoc-analysis/05_highest_revenue_month_by_city.sql)
 - [`06_repeat_passenger_rate_analysis.sql`](SQL/ad-hoc-analysis/06_repeat_passenger_rate_analysis.sql)
-
-## How to Explore the Project
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/<your-github-username>/GoodCabs-Transportation-Analysis.git
-cd GoodCabs-Transportation-Analysis
-```
-
-Replace `<your-github-username>` with your GitHub username.
-
-### 2. Review the project brief
-
-Start with the documents in the `source/` folder to understand the business context, project requirements, and ad-hoc requests.
-
-### 3. Run the SQL analysis
-
-1. Open MySQL Workbench or your preferred MySQL client.
-2. Connect to the database containing the GoodCabs tables.
-3. Open a query from `sql/ad-hoc-analysis/`.
-4. Check and update database/schema qualifiers if your local database names differ.
-5. Execute the query and compare the result with the corresponding CSV in `outputs/ad-hoc-analysis/`.
-
-> **Note:** The SQL scripts assume the table names and columns supplied with the project dataset. The monthly target query uses `trips_db` and `targets_db` schema qualifiers; update these if your local schema names are different.
 
 ## Power BI Dashboard
 
